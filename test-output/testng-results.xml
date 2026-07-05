@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="15" total="15" passed="0" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-05T19:15:37 EET" name="Default suite" finished-at="2026-07-05T19:15:43 EET" duration-ms="6662">
+    <groups>
+    </groups>
+    <test started-at="2026-07-05T19:15:37 EET" name="Default test" finished-at="2026-07-05T19:15:43 EET" duration-ms="6662">
+      <class name="Project2.Project2">
+        <test-method is-config="true" signature="mySetup()[pri:0, instance:Project2.Project2@2f48b3d2]" started-at="2026-07-05T19:15:37 EET" name="mySetup" finished-at="2026-07-05T19:15:43 EET" duration-ms="6634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mySetup -->
+      </class> <!-- Project2.Project2 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
