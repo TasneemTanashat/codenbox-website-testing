@@ -5,8 +5,8 @@
     <classes>
       <class name="Project2.Project2">
         <methods>
+          <include name="RadioButtonsTest"/>
           <include name="mySetup"/>
-          <include name="IFrame"/>
         </methods>
       </class> <!-- Project2.Project2 -->
     </classes>

@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
-                    <span>C:\Users\tasneem\AppData\Local\Temp\testng-eclipse--1245433413\testng-customsuite.xml</span>
+                    <span>C:\Users\tasneem\AppData\Local\Temp\testng-eclipse-337669763\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,21 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">0 methods,   </span>
+                    <span class="method-stats">1 method,   1 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods passed suite-Default_suite"> (hide)</a> <!-- hide-methods passed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods passed suite-Default_suite"> (show)</a> <!-- show-methods passed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Default_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="Project2.Project2" class="method navigator-link" hash-for-method="openCalender">openCalender</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Default_suite -->
                   </li>
                 </ul>
               </div> <!-- suite-section-content -->
@@ -104,10 +118,25 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Default_suite" class="panel Default_suite">
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">Project2.Project2</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="openCalender">
+                  </a> <!-- openCalender -->
+                  <span class="method-name">openCalender</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
         </div> <!-- panel Default_suite -->
         <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\tasneem\AppData\Local\Temp\testng-eclipse--1245433413\testng-customsuite.xml</span>
+            <span class="header-content">C:\Users\tasneem\AppData\Local\Temp\testng-eclipse-337669763\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -156,12 +185,16 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(0);
+data.addRows(1);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'openCalender')
+data.setCell(0, 2, 'Project2.Project2')
+data.setCell(0, 3, 2300);
 window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 0 ms</span>
+              <span class="suite-total-time">Total running time: 2 seconds</span>
               <div id="times-div-Default_suite">
               </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
@@ -176,41 +209,39 @@ return data;
         </div> <!-- panel -->
         <div panel-name="ignored-methods-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">15 ignored methods</span>
+            <span class="header-content">14 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="ignored-class-div">
               <span class="ignored-class-name">Project2.Project2</span>
               <div class="ignored-methods-div">
-                <span class="ignored-method-name">TheTable</span>
-                <br/>
-                <span class="ignored-method-name">HideAndShow</span>
-                <br/>
-                <span class="ignored-method-name">IFrame</span>
-                <br/>
-                <span class="ignored-method-name">MouseHover</span>
-                <br/>
-                <span class="ignored-method-name">openCalender</span>
-                <br/>
-                <span class="ignored-method-name">Confirm</span>
-                <br/>
-                <span class="ignored-method-name">DynamicDropDownList</span>
-                <br/>
                 <span class="ignored-method-name">OpenTab</span>
-                <br/>
-                <span class="ignored-method-name">CheckBox</span>
-                <br/>
-                <span class="ignored-method-name">OpenWindow</span>
                 <br/>
                 <span class="ignored-method-name">EnableAndDisable</span>
                 <br/>
-                <span class="ignored-method-name">SelectTagStaticDropDownList</span>
-                <br/>
                 <span class="ignored-method-name">DownloadFileToTest</span>
+                <br/>
+                <span class="ignored-method-name">CheckBox</span>
+                <br/>
+                <span class="ignored-method-name">Alert</span>
+                <br/>
+                <span class="ignored-method-name">Confirm</span>
+                <br/>
+                <span class="ignored-method-name">TheTable</span>
                 <br/>
                 <span class="ignored-method-name">RadioButtonsTest</span>
                 <br/>
-                <span class="ignored-method-name">Alert</span>
+                <span class="ignored-method-name">DynamicDropDownList</span>
+                <br/>
+                <span class="ignored-method-name">HideAndShow</span>
+                <br/>
+                <span class="ignored-method-name">MouseHover</span>
+                <br/>
+                <span class="ignored-method-name">OpenWindow</span>
+                <br/>
+                <span class="ignored-method-name">IFrame</span>
+                <br/>
+                <span class="ignored-method-name">SelectTagStaticDropDownList</span>
                 <br/>
               </div> <!-- ignored-methods-div -->
             </div> <!-- ignored-class-div -->
@@ -227,6 +258,10 @@ return data;
                 <span class="method-name">mySetup</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-test before -->
+              <div class="test-method">
+                <span class="method-name">openCalender</span>
+                <span class="method-start">11142 ms</span>
+              </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
       </div> <!-- main-panel-root -->

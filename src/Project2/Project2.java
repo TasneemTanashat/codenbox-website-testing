@@ -30,11 +30,12 @@ public class Project2 {
 	SoftAssert myAssert = new SoftAssert();
 
 	@BeforeTest
-	public void mySetup() {
+	public void mySetup() throws InterruptedException {
 
 		driver.get(WebSite);
 
 		driver.manage().window().maximize();
+		Thread.sleep(1000);
 	}
 
 	@Test(priority = 1, invocationCount = 10, enabled = false)
@@ -74,7 +75,7 @@ public class Project2 {
 
 	}
 
-	@Test(priority = 3, enabled = false)
+	@Test(priority = 3, enabled = false )
 	public void SelectTagStaticDropDownList() {
 
 		WebElement mySelectTag = driver.findElement(By.id("dropdown-class-example"));
